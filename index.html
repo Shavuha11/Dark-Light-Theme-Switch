@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sdfsfs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div>
+            <h1>Themes of Kirby</h1>
+            <a href="#">Home</a>
+            <a href="#">Themes</a>
+            <a href="#">Blocks</a>
+            <a href="#">Blog</a>
+            <a href="#">Resources</a>
+            <a href="#">Pricing</a>
+            <a href="#">About</a>
+        </div>
+        <div>
+            <img src="https://www.iconpacks.net/icons/1/free-twitter-icon-117-thumb.png">
+            <img src="https://cdn-icons-png.flaticon.com/512/2866/2866321.png"> 
+            <button id="theme-toggle">Theme</button>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Dark Theme</h1>
+        <p>$59 / yr</p>
+        <p>A dark theme to create a landing page for your business. Dark theme is <br> built on a custom framework making it light and super fast, perfect for a <br> stunning and responsive website.</p>
+    
+        <div class="buttons">
+                <button class="button1">Join Theme Club</button>
+                <button>Purchase Only</button>
+                <button>Viev Demo <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3ZM5 5h7v2H7v10h10v-5h2v7H5V5Z"/>
+         </svg></button>
+        </div>
+    </main>
+
+
+<script>
+    const toggle = document.getElementById("theme-toggle");
+    const html = document.documentElement; // <html> element
+
+    toggle.addEventListener("click", () => {
+    html.classList.toggle("dark-mode");
+    });
+</script>
+</body>    
+</html>

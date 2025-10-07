@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Agbalumo&display=swap');
+
+:root {
+    --bg-color: white;
+    --text-color: black;
+    --nav-btn-hover: black;
+    --btn1-foni: black;
+    --btn1-rang: white;
+    --btn23-foni: white;
+    --btn23-rang: black;
+    --bbtn23-rang: black;
+}
+
+.dark-mode {
+    --bg-color: black;
+    --text-color: white;
+    --nav-btn-hover: white;
+    --btn1-foni: white;
+    --btn1-rang: black;
+    --btn23-foni: black;
+    --btn23-rang: white;
+    --bbtn23-rang: grey;
+}
+
+body {
+    color: var(--text-color);
+    background: var(--bg-color);
+    transition: background 0.5s ease, color 0.5s ease;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+
+nav div:first-child {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#theme-toggle {
+    border: 2px solid var(--bbtn23-rang);
+    border-radius: 5px;
+}
+
+nav div:last-child {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav img {
+    width: 20px;
+    height: 20px;
+}
+
+nav h1 {
+    font-family: "Agbalumo", system-ui;
+    font-size: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: grey;
+}
+
+nav a:hover {
+    color: var(--nav-btn-hover);
+}
+
+main h1 {
+    font-size: 60px;
+    font-family: "Inter", Helvetica, sans-serif;
+    font-weight: 800;
+}
+
+main p {
+    font-size: 25px;
+}
+
+main {
+    text-align: center;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+main button {
+    padding: 20px;
+    height: 1rem;
+    border: 2px solid var(--bbtn23-rang);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+.buttons button:nth-child(2), button:nth-child(3) {
+    background-color: var(--btn23-foni);
+    color: var(--btn23-rang);
+}
+
+.button1 {
+    background-color: var(--btn1-foni);
+    color: var(--btn1-rang);
+}
+
+main button:hover {
+    transform: translateY(-5px);
+    transition: 0.4s;
+}
